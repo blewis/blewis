@@ -12,7 +12,7 @@ I am an Affiliate of Harvard's **Institute for Quantitative Social Science (IQSS
 
 ### Open Inference Initiative
 
-The Open Inference Initiative explores how spatial structure can make AI systems more **auditable, deterministic, efficient, and useful for reasoning about the physical and social world**.
+The Open Inference Initiative explores how spatial structure can make AI systems more auditable, deterministic, efficient, and useful for reasoning about the physical and social world.
 
 A central research direction is a spatial inference substrate built around explicit provenance, deterministic operations, and AI-assisted interfaces.
 
